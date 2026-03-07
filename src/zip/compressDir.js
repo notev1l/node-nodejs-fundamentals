@@ -12,6 +12,13 @@ const compressDir = async () => {
   const entries = [];
 
   try {
+    await fsPromises.access(pathToCompress)
+  } catch (err) {
+    console.error('FS operation failed: "toCompress" directory not found');
+    process.exit(1)
+  }
+
+  try {
     await fsPromises.access(pathToCompressed)
   } catch (err) {
     await fsPromises.mkdir(pathToCompressed) 

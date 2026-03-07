@@ -11,6 +11,12 @@ const compressDir = async () => {
   const pathToCompressed = path.join(pathToWorkspace, 'compressed');
   const entries = [];
 
+  try {
+    await fsPromises.access(pathToCompressed)
+  } catch (err) {
+    await fsPromises.mkdir(pathToCompressed) 
+  }
+
   async function getFiles(dirPath) {
     const dirList = await fsPromises.readdir(dirPath);
 

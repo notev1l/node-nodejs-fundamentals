@@ -1,0 +1,191 @@
+{
+  "rootPath": "C:\\Users\\skyba\\dev\\sandbox\\nodejs\\node-nodejs-fundamentals\\workspace",
+  "entries": [
+    {
+      "path": "adir",
+      "type": "directory"
+    },
+    {
+      "path": "adir\\afile.txt",
+      "type": "file",
+      "size": 5,
+      "content": "YWZpbGU="
+    },
+    {
+      "path": "amd.js",
+      "type": "file",
+      "size": 29,
+      "content": "Y29uc29sZS5sb2coJ2FtZCA9PT0gaW50ZWwnKTs="
+    },
+    {
+      "path": "compressed",
+      "type": "directory"
+    },
+    {
+      "path": "compressed\\archive.br",
+      "type": "file",
+      "size": 1990,
+      "content": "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"
+    },
+    {
+      "path": "decompressed",
+      "type": "directory"
+    },
+    {
+      "path": "decompressed\\bsub",
+      "type": "directory"
+    },
+    {
+      "path": "decompressed\\bsub\\aaFile4.txt",
+      "type": "file",
+      "size": 683,
+      "content": "RnVzY2UgcmhvbmN1cyB2ZWwgdGVsbHVzIHNlZCBhdWN0b3IuIE1hdXJpcyBpcHN1bSBwdXJ1cywgdmFyaXVzIHF1aXMgbmlzaSBxdWlzLCBibGFuZGl0IGJsYW5kaXQgdmVsaXQuIERvbmVjIGRvbG9yIHR1cnBpcywgZWdlc3RhcyB2aXRhZSBkdWkgZXQsIHByZXRpdW0gYmxhbmRpdCBzZW0uIFByYWVzZW50IGFsaXF1ZXQgZXUgbWFnbmEgZXUgZWZmaWNpdHVyLiBNb3JiaSB2aXRhZSBkYXBpYnVzIG1hZ25hLiBQcm9pbiB2dWxwdXRhdGUgcnV0cnVtIGZpbmlidXMuIE51bmMgdm9sdXRwYXQgY3Vyc3VzIGZlcm1lbnR1bS4gTWFlY2VuYXMgc2VtcGVyIHF1aXMgdXJuYSBlZ2V0IGxvYm9ydGlzLiBTdXNwZW5kaXNzZSBpbnRlcmR1bSB0ZW1wb3IgYWxpcXVldC4gQ3VyYWJpdHVyIG5vbiB2ZXN0aWJ1bHVtIG5lcXVlLiBQaGFzZWxsdXMgcGhhcmV0cmEsIHRvcnRvciBpZCB0ZW1wdXMgcmhvbmN1cywgbGFjdXMgbWF1cmlzIGZpbmlidXMgbWF1cmlzLCBhdCBwaGFyZXRyYSB0dXJwaXMgbmlzbCB2aXRhZSBxdWFtLiBJbnRlZ2VyIHNlZCBmZWxpcyB0aW5jaWR1bnQgbWFnbmEgc3VzY2lwaXQgZXVpc21vZC4gSW4gYWMgbWV0dXMgbW9sbGlzIG1hc3NhIHJ1dHJ1bSBwb3N1ZXJlLiBTZWQgc2VtcGVyIGZlbGlzIHZpdGFlIGlwc3VtIGZhY2lsaXNpcyBpbXBlcmRpZXQuIE5hbSBhYyBncmF2aWRhIGxlY3R1cy4="
+    },
+    {
+      "path": "decompressed\\bsub\\compressFile2.txt",
+      "type": "file",
+      "size": 748,
+      "content": "RXRpYW0gcXVpcyBsaWd1bGEgZmFjaWxpc2lzLCBpYWN1bGlzIG51bmMgcXVpcywgcnV0cnVtIGRpYW0uIE1hdXJpcyB0b3J0b3IgdG9ydG9yLCBsYW9yZWV0IHV0IHByZXRpdW0gYWxpcXVldCwgdmVuZW5hdGlzIGV1IGRvbG9yLiBNYWVjZW5hcyBtZXR1cyB0ZWxsdXMsIGNvbnNlY3RldHVyIGVnZXQgcHVydXMgdHJpc3RpcXVlLCBmaW5pYnVzIG1vbGVzdGllIHNlbS4gU2VkIGdyYXZpZGEgbWFzc2EgcmlzdXMsIGluIHNvZGFsZXMgZHVpIHBvcnRhIGEuIER1aXMgZWdldCBhbnRlIHZlaGljdWxhLCBjb25zZXF1YXQgbnVuYyBpZCwgc2NlbGVyaXNxdWUgbmVxdWUuIE9yY2kgdmFyaXVzIG5hdG9xdWUgcGVuYXRpYnVzIGV0IG1hZ25pcyBkaXMgcGFydHVyaWVudCBtb250ZXMsIG5hc2NldHVyIHJpZGljdWx1cyBtdXMuIENyYXMgbWF4aW11cyBwaGFyZXRyYSBzY2VsZXJpc3F1ZS4gQ2xhc3MgYXB0ZW50IHRhY2l0aSBzb2Npb3NxdSBhZCBsaXRvcmEgdG9ycXVlbnQgcGVyIGNvbnViaWEgbm9zdHJhLCBwZXIgaW5jZXB0b3MgaGltZW5hZW9zLiBNYWVjZW5hcyBmaW5pYnVzIHNlbSB1dCBpYWN1bGlzIG9ybmFyZS4gRHVpcyBhdCB0b3J0b3IgZXN0LiBWZXN0aWJ1bHVtIGNvbW1vZG8gYWxpcXVldCB2aXZlcnJhLiBBbGlxdWFtIGFjIHBvcnR0aXRvciBpcHN1bS4gUHJhZXNlbnQgdmVoaWN1bGEgYSBkb2xvciBzZW1wZXIgc2VtcGVyLiBNYXVyaXMgaWQgdGluY2lkdW50IG51bGxhLCBuZWMgdWx0cmljaWVzIGF1Z3VlLg=="
+    },
+    {
+      "path": "decompressed\\bsub\\ysub",
+      "type": "directory"
+    },
+    {
+      "path": "decompressed\\bsub\\ysub\\compressFile3.txt",
+      "type": "file",
+      "size": 864,
+      "content": "RHVpcyB2aXZlcnJhIHBlbGxlbnRlc3F1ZSB2ZWhpY3VsYS4gTmFtIGNvbnZhbGxpcyBuZXF1ZSBzaXQgYW1ldCBlbGVtZW50dW0gcG9zdWVyZS4gRHVpcyBlbGVtZW50dW0sIG9kaW8gcXVpcyBmYWNpbGlzaXMgYmliZW5kdW0sIG1hc3NhIGlwc3VtIGZhdWNpYnVzIGxpZ3VsYSwgdXQgZWZmaWNpdHVyIHRlbGx1cyBzZW0gaW4gc2VtLiBQcmFlc2VudCBlZ2V0IGFudGUgb3JjaS4gQWxpcXVhbSBhbnRlIG1pLCBwcmV0aXVtIGVnZXQgZXggdml0YWUsIGV1aXNtb2QgZWdlc3RhcyBvZGlvLiBDcmFzIGNvbmd1ZSB1cm5hIGF0IGRvbG9yIGZyaW5naWxsYSBwbGFjZXJhdC4gTmFtIGRpY3R1bSB0cmlzdGlxdWUgdWx0cmljaWVzLiBTZWQgbWF0dGlzIHZhcml1cyBkb2xvciBldCBsb2JvcnRpcy4gUXVpc3F1ZSBhdWN0b3IgZXJhdCBmZXVnaWF0LCBmaW5pYnVzIHR1cnBpcyBub24sIGZyaW5naWxsYSByaXN1cy4gU2VkIGxlbyBsaWd1bGEsIHNlbXBlciBhIGxvcmVtIG5vbiwgY29uc2VjdGV0dXIgcG9ydGEgbGVvLiBNb3JiaSBmYXVjaWJ1cyB0aW5jaWR1bnQgbWV0dXMgZXUgdmFyaXVzLiBQaGFzZWxsdXMgc2FnaXR0aXMgbWkgc2l0IGFtZXQgdXJuYSBwdWx2aW5hciBjb25zZWN0ZXR1ci4gRnVzY2UgcGVsbGVudGVzcXVlIGhlbmRyZXJpdCBncmF2aWRhLiBFdGlhbSBzY2VsZXJpc3F1ZSBhdWN0b3IgdG9ydG9yLCBvcm5hcmUgZmVybWVudHVtIGVzdCBiaWJlbmR1bSBsYW9yZWV0LiBFdGlhbSBjb25zZWN0ZXR1ciBsZW8gY29uc2VjdGV0dXIgdHVycGlzIHVsbGFtY29ycGVyIGF1Y3Rvci4gU2VkIHJ1dHJ1bSBlbGl0IHNpdCBhbWV0IG1ldHVzIHVsdHJpY2VzLCB0aW5jaWR1bnQgdGVtcHVzIHF1YW0gY29uc2VjdGV0dXIu"
+    },
+    {
+      "path": "decompressed\\compressFile1.txt",
+      "type": "file",
+      "size": 395,
+      "content": "SGFuZGxpbmcgbGFyZ2UgZmlsZXMgY2FuIGJlIGNoYWxsZW5naW5nLCBlc3BlY2lhbGx5IHdoZW4gaXQgY29tZXMgdG8gcHJvY2Vzc2luZyB0aGVtIGVmZmljaWVudGx5IHdpdGhvdXQgY29uc3VtaW5nIGxhcmdlIGFtb3VudHMgb2YgbWVtb3J5LiBJbiB0aGlzIGFydGljbGUsIHdlJ2xsIGV4cGxvcmUgaG93IHRvIHJlYWQgZmlsZXMgbGluZS1ieS1saW5lIGluIE5vZGUuanMsIGEgcG9wdWxhciBhbmQgdmVyc2F0aWxlIEphdmFTY3JpcHQgcnVudGltZS4gVGhpcyBtZXRob2Qgd2lsbCBwcm92ZSBwYXJ0aWN1bGFybHkgdXNlZnVsIHdoZW4gd29ya2luZyB3aXRoIGVub3Jtb3VzIGZpbGVzIG9yIHdoZW4geW91IG5lZWQgdG8gYXBwbHkgb3BlcmF0aW9ucyBvbiBlYWNoIGxpbmUgc2VwYXJhdGVseS4="
+    },
+    {
+      "path": "file1.txt",
+      "type": "file",
+      "size": 96,
+      "content": "dGhlIGxvbmdlc3QgaXMgbm90IGFsd2F5cyB0aGUgc2hvcnRlc3QsIGJ1dCB0aGUgaGFyZGVzdCBpcyB0aGUgbGlxdWlkIHdpdGggdGhlIGhpZ2hlc3QgcmFtIHVzYWdl"
+    },
+    {
+      "path": "index.js",
+      "type": "file",
+      "size": 28,
+      "content": "Y29uc29sZS5sb2coJ0hlbGxvIFdvcmxkIScpOw=="
+    },
+    {
+      "path": "merged.txt",
+      "type": "file",
+      "size": 27,
+      "content": "YXBwbGVzYWZhcmlhYmMnaGVsbG8gd29ybGQn"
+    },
+    {
+      "path": "parts",
+      "type": "directory"
+    },
+    {
+      "path": "parts\\abc.txt",
+      "type": "file",
+      "size": 3,
+      "content": "YWJj"
+    },
+    {
+      "path": "parts\\apple.txt",
+      "type": "file",
+      "size": 5,
+      "content": "YXBwbGU="
+    },
+    {
+      "path": "parts\\safari.txt",
+      "type": "file",
+      "size": 6,
+      "content": "c2FmYXJp"
+    },
+    {
+      "path": "parts\\test",
+      "type": "directory"
+    },
+    {
+      "path": "parts\\test\\something.txt",
+      "type": "file",
+      "size": 9,
+      "content": "c29tZXRoaW5n"
+    },
+    {
+      "path": "parts\\text.js",
+      "type": "file",
+      "size": 13,
+      "content": "J2hlbGxvIHdvcmxkJw=="
+    },
+    {
+      "path": "parts\\window.txt",
+      "type": "file",
+      "size": 6,
+      "content": "d2luZG93"
+    },
+    {
+      "path": "parts\\youtube.txt",
+      "type": "file",
+      "size": 7,
+      "content": "eW91dHViZQ=="
+    },
+    {
+      "path": "subdir",
+      "type": "directory"
+    },
+    {
+      "path": "subdir\\asubdir",
+      "type": "directory"
+    },
+    {
+      "path": "subdir\\asubdir\\aasubnested.txt",
+      "type": "file",
+      "size": 11,
+      "content": "dGVzdCBzdWJkaXI="
+    },
+    {
+      "path": "subdir\\nested.txt",
+      "type": "file",
+      "size": 100,
+      "content": "bmVzdGVkIGluIHRoZSBkZWVwZXN0IGNhdmUgb2YgdGhlIHdob2xlIG5vZGUga2luZ2RvbSBsaWVzIHRoZSBncmVhdGVzdCBjb2RlciB0aGUgcmVhbG0gaGFzIGV2ZXIgc2Vlbg=="
+    },
+    {
+      "path": "toCompress",
+      "type": "directory"
+    },
+    {
+      "path": "toCompress\\bsub",
+      "type": "directory"
+    },
+    {
+      "path": "toCompress\\bsub\\aaFile4.txt",
+      "type": "file",
+      "size": 683,
+      "content": "RnVzY2UgcmhvbmN1cyB2ZWwgdGVsbHVzIHNlZCBhdWN0b3IuIE1hdXJpcyBpcHN1bSBwdXJ1cywgdmFyaXVzIHF1aXMgbmlzaSBxdWlzLCBibGFuZGl0IGJsYW5kaXQgdmVsaXQuIERvbmVjIGRvbG9yIHR1cnBpcywgZWdlc3RhcyB2aXRhZSBkdWkgZXQsIHByZXRpdW0gYmxhbmRpdCBzZW0uIFByYWVzZW50IGFsaXF1ZXQgZXUgbWFnbmEgZXUgZWZmaWNpdHVyLiBNb3JiaSB2aXRhZSBkYXBpYnVzIG1hZ25hLiBQcm9pbiB2dWxwdXRhdGUgcnV0cnVtIGZpbmlidXMuIE51bmMgdm9sdXRwYXQgY3Vyc3VzIGZlcm1lbnR1bS4gTWFlY2VuYXMgc2VtcGVyIHF1aXMgdXJuYSBlZ2V0IGxvYm9ydGlzLiBTdXNwZW5kaXNzZSBpbnRlcmR1bSB0ZW1wb3IgYWxpcXVldC4gQ3VyYWJpdHVyIG5vbiB2ZXN0aWJ1bHVtIG5lcXVlLiBQaGFzZWxsdXMgcGhhcmV0cmEsIHRvcnRvciBpZCB0ZW1wdXMgcmhvbmN1cywgbGFjdXMgbWF1cmlzIGZpbmlidXMgbWF1cmlzLCBhdCBwaGFyZXRyYSB0dXJwaXMgbmlzbCB2aXRhZSBxdWFtLiBJbnRlZ2VyIHNlZCBmZWxpcyB0aW5jaWR1bnQgbWFnbmEgc3VzY2lwaXQgZXVpc21vZC4gSW4gYWMgbWV0dXMgbW9sbGlzIG1hc3NhIHJ1dHJ1bSBwb3N1ZXJlLiBTZWQgc2VtcGVyIGZlbGlzIHZpdGFlIGlwc3VtIGZhY2lsaXNpcyBpbXBlcmRpZXQuIE5hbSBhYyBncmF2aWRhIGxlY3R1cy4="
+    },
+    {
+      "path": "toCompress\\bsub\\compressFile2.txt",
+      "type": "file",
+      "size": 748,
+      "content": "RXRpYW0gcXVpcyBsaWd1bGEgZmFjaWxpc2lzLCBpYWN1bGlzIG51bmMgcXVpcywgcnV0cnVtIGRpYW0uIE1hdXJpcyB0b3J0b3IgdG9ydG9yLCBsYW9yZWV0IHV0IHByZXRpdW0gYWxpcXVldCwgdmVuZW5hdGlzIGV1IGRvbG9yLiBNYWVjZW5hcyBtZXR1cyB0ZWxsdXMsIGNvbnNlY3RldHVyIGVnZXQgcHVydXMgdHJpc3RpcXVlLCBmaW5pYnVzIG1vbGVzdGllIHNlbS4gU2VkIGdyYXZpZGEgbWFzc2EgcmlzdXMsIGluIHNvZGFsZXMgZHVpIHBvcnRhIGEuIER1aXMgZWdldCBhbnRlIHZlaGljdWxhLCBjb25zZXF1YXQgbnVuYyBpZCwgc2NlbGVyaXNxdWUgbmVxdWUuIE9yY2kgdmFyaXVzIG5hdG9xdWUgcGVuYXRpYnVzIGV0IG1hZ25pcyBkaXMgcGFydHVyaWVudCBtb250ZXMsIG5hc2NldHVyIHJpZGljdWx1cyBtdXMuIENyYXMgbWF4aW11cyBwaGFyZXRyYSBzY2VsZXJpc3F1ZS4gQ2xhc3MgYXB0ZW50IHRhY2l0aSBzb2Npb3NxdSBhZCBsaXRvcmEgdG9ycXVlbnQgcGVyIGNvbnViaWEgbm9zdHJhLCBwZXIgaW5jZXB0b3MgaGltZW5hZW9zLiBNYWVjZW5hcyBmaW5pYnVzIHNlbSB1dCBpYWN1bGlzIG9ybmFyZS4gRHVpcyBhdCB0b3J0b3IgZXN0LiBWZXN0aWJ1bHVtIGNvbW1vZG8gYWxpcXVldCB2aXZlcnJhLiBBbGlxdWFtIGFjIHBvcnR0aXRvciBpcHN1bS4gUHJhZXNlbnQgdmVoaWN1bGEgYSBkb2xvciBzZW1wZXIgc2VtcGVyLiBNYXVyaXMgaWQgdGluY2lkdW50IG51bGxhLCBuZWMgdWx0cmljaWVzIGF1Z3VlLg=="
+    },
+    {
+      "path": "toCompress\\bsub\\ysub",
+      "type": "directory"
+    },
+    {
+      "path": "toCompress\\bsub\\ysub\\compressFile3.txt",
+      "type": "file",
+      "size": 864,
+      "content": "RHVpcyB2aXZlcnJhIHBlbGxlbnRlc3F1ZSB2ZWhpY3VsYS4gTmFtIGNvbnZhbGxpcyBuZXF1ZSBzaXQgYW1ldCBlbGVtZW50dW0gcG9zdWVyZS4gRHVpcyBlbGVtZW50dW0sIG9kaW8gcXVpcyBmYWNpbGlzaXMgYmliZW5kdW0sIG1hc3NhIGlwc3VtIGZhdWNpYnVzIGxpZ3VsYSwgdXQgZWZmaWNpdHVyIHRlbGx1cyBzZW0gaW4gc2VtLiBQcmFlc2VudCBlZ2V0IGFudGUgb3JjaS4gQWxpcXVhbSBhbnRlIG1pLCBwcmV0aXVtIGVnZXQgZXggdml0YWUsIGV1aXNtb2QgZWdlc3RhcyBvZGlvLiBDcmFzIGNvbmd1ZSB1cm5hIGF0IGRvbG9yIGZyaW5naWxsYSBwbGFjZXJhdC4gTmFtIGRpY3R1bSB0cmlzdGlxdWUgdWx0cmljaWVzLiBTZWQgbWF0dGlzIHZhcml1cyBkb2xvciBldCBsb2JvcnRpcy4gUXVpc3F1ZSBhdWN0b3IgZXJhdCBmZXVnaWF0LCBmaW5pYnVzIHR1cnBpcyBub24sIGZyaW5naWxsYSByaXN1cy4gU2VkIGxlbyBsaWd1bGEsIHNlbXBlciBhIGxvcmVtIG5vbiwgY29uc2VjdGV0dXIgcG9ydGEgbGVvLiBNb3JiaSBmYXVjaWJ1cyB0aW5jaWR1bnQgbWV0dXMgZXUgdmFyaXVzLiBQaGFzZWxsdXMgc2FnaXR0aXMgbWkgc2l0IGFtZXQgdXJuYSBwdWx2aW5hciBjb25zZWN0ZXR1ci4gRnVzY2UgcGVsbGVudGVzcXVlIGhlbmRyZXJpdCBncmF2aWRhLiBFdGlhbSBzY2VsZXJpc3F1ZSBhdWN0b3IgdG9ydG9yLCBvcm5hcmUgZmVybWVudHVtIGVzdCBiaWJlbmR1bSBsYW9yZWV0LiBFdGlhbSBjb25zZWN0ZXR1ciBsZW8gY29uc2VjdGV0dXIgdHVycGlzIHVsbGFtY29ycGVyIGF1Y3Rvci4gU2VkIHJ1dHJ1bSBlbGl0IHNpdCBhbWV0IG1ldHVzIHVsdHJpY2VzLCB0aW5jaWR1bnQgdGVtcHVzIHF1YW0gY29uc2VjdGV0dXIu"
+    },
+    {
+      "path": "toCompress\\compressFile1.txt",
+      "type": "file",
+      "size": 395,
+      "content": "SGFuZGxpbmcgbGFyZ2UgZmlsZXMgY2FuIGJlIGNoYWxsZW5naW5nLCBlc3BlY2lhbGx5IHdoZW4gaXQgY29tZXMgdG8gcHJvY2Vzc2luZyB0aGVtIGVmZmljaWVudGx5IHdpdGhvdXQgY29uc3VtaW5nIGxhcmdlIGFtb3VudHMgb2YgbWVtb3J5LiBJbiB0aGlzIGFydGljbGUsIHdlJ2xsIGV4cGxvcmUgaG93IHRvIHJlYWQgZmlsZXMgbGluZS1ieS1saW5lIGluIE5vZGUuanMsIGEgcG9wdWxhciBhbmQgdmVyc2F0aWxlIEphdmFTY3JpcHQgcnVudGltZS4gVGhpcyBtZXRob2Qgd2lsbCBwcm92ZSBwYXJ0aWN1bGFybHkgdXNlZnVsIHdoZW4gd29ya2luZyB3aXRoIGVub3Jtb3VzIGZpbGVzIG9yIHdoZW4geW91IG5lZWQgdG8gYXBwbHkgb3BlcmF0aW9ucyBvbiBlYWNoIGxpbmUgc2VwYXJhdGVseS4="
+    }
+  ]
+}
